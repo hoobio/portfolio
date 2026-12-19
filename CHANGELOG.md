@@ -1,5 +1,55 @@
 # Changelog
 
+## [0.1.11](https://github.com/hoobio/portfolio/compare/v0.1.10...v0.1.11) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** 🐛 pin handlebars 4.7.10 for two critical advisories ([#77](https://github.com/hoobio/portfolio/issues/77)) ([cfd40f2](https://github.com/hoobio/portfolio/commit/cfd40f20b1b70148bfcbc8a9c3fc761b5bc160dd))
+* **deps:** update all non-major dependencies ([#95](https://github.com/hoobio/portfolio/issues/95)) ([0474512](https://github.com/hoobio/portfolio/commit/0474512d3f28a7e5c624bd45ad3e947f7b135264))
+* **deps:** update dependency d3 to v7.9.1 ([#94](https://github.com/hoobio/portfolio/issues/94)) ([be3906f](https://github.com/hoobio/portfolio/commit/be3906f221d646384a805cd9d8ea281f7011b593))
+* **deps:** update dependency react-router-dom to v7.18.5 ([#83](https://github.com/hoobio/portfolio/issues/83)) ([7a2ecf1](https://github.com/hoobio/portfolio/commit/7a2ecf16a8226b24d774ba29b50128a00b08ff5a))
+* **deps:** update dependency react-router-dom to v7.18.8 ([#102](https://github.com/hoobio/portfolio/issues/102)) ([ba8a71b](https://github.com/hoobio/portfolio/commit/ba8a71b6daec70083f5d576e39d7e3a4681aa98d))
+* **deps:** update dependency swagger-ui-dist to v5.34.1 ([#87](https://github.com/hoobio/portfolio/issues/87)) ([0e06ba7](https://github.com/hoobio/portfolio/commit/0e06ba76071d4e4345635f531f44d8388d09f483))
+* **deps:** update dependency zod to v4.6.6 [security] ([#75](https://github.com/hoobio/portfolio/issues/75)) ([1648330](https://github.com/hoobio/portfolio/commit/1648330bc5fb5111cba1a93ca98ef034e7ae7815))
+
+
+### Miscellaneous Chores
+
+* 🔧 drop the Renovate vulnerability setting now set globally ([#76](https://github.com/hoobio/portfolio/issues/76)) ([df59488](https://github.com/hoobio/portfolio/commit/df594885a397a47d9b94e1f0798d9409e872d15d))
+* 🔧 stop Renovate automerging non-major updates ([#86](https://github.com/hoobio/portfolio/issues/86)) ([c163a26](https://github.com/hoobio/portfolio/commit/c163a26b7098f684e00e7ec4be6f6ce1afc1ed66))
+* **deps:** lock file maintenance ([#69](https://github.com/hoobio/portfolio/issues/69)) ([1b905ef](https://github.com/hoobio/portfolio/commit/1b905ef5406dfbf3971b425b7e676106a64d5e94))
+* **deps:** lock file maintenance ([#78](https://github.com/hoobio/portfolio/issues/78)) ([f3b3aa4](https://github.com/hoobio/portfolio/commit/f3b3aa496b8be5c57cebfd99a79908e7771ab792))
+* **deps:** lock file maintenance ([#89](https://github.com/hoobio/portfolio/issues/89)) ([d87c499](https://github.com/hoobio/portfolio/commit/d87c499784c4db253fed6d2091234c17040da767))
+* **deps:** lock file maintenance ([#97](https://github.com/hoobio/portfolio/issues/97)) ([8d4f754](https://github.com/hoobio/portfolio/commit/8d4f754a6716abc5a1cd5bd432533e4505609192))
+* **deps:** update all major dependencies (major) ([#71](https://github.com/hoobio/portfolio/issues/71)) ([8bff900](https://github.com/hoobio/portfolio/commit/8bff900380cd03b7132407cc666b9cc228a42ced))
+* **deps:** update all major dependencies (major) ([#96](https://github.com/hoobio/portfolio/issues/96)) ([f844923](https://github.com/hoobio/portfolio/commit/f844923b7e0e372e3359e0a92fe08093f9d575bf))
+* **deps:** update all non-major dependencies ([#100](https://github.com/hoobio/portfolio/issues/100)) ([a38114b](https://github.com/hoobio/portfolio/commit/a38114bf530680760267f7612a82d0169617ddc4))
+* **deps:** update all non-major dependencies to v4.3.4 ([#93](https://github.com/hoobio/portfolio/issues/93)) ([e627d89](https://github.com/hoobio/portfolio/commit/e627d8907a2ab57c77b66f5912985d481d8f36ff))
+* **deps:** update all non-major dependencies to v5.1.0 ([#92](https://github.com/hoobio/portfolio/issues/92)) ([0080b30](https://github.com/hoobio/portfolio/commit/0080b306bf4ca6b7509c9402118bebbaea19928e))
+* **deps:** update dependency @faker-js/faker to v10.6.0 ([#67](https://github.com/hoobio/portfolio/issues/67)) ([f4dc89c](https://github.com/hoobio/portfolio/commit/f4dc89ccbb1e655f00951a185240085f988bd614))
+* **deps:** update dependency @playwright/test to v1.66.1 ([#105](https://github.com/hoobio/portfolio/issues/105)) ([ca05ed6](https://github.com/hoobio/portfolio/commit/ca05ed65dcbd866cf918a31505ab1c2e37dc06a0))
+* **deps:** update dependency @types/node to v26.6.6 ([#84](https://github.com/hoobio/portfolio/issues/84)) ([f008674](https://github.com/hoobio/portfolio/commit/f0086748785d4af3b9f095fa13c5ec4a38f66a1b))
+* **deps:** update dependency @vitejs/plugin-react to v6.2.0 ([#90](https://github.com/hoobio/portfolio/issues/90)) ([f6f92b5](https://github.com/hoobio/portfolio/commit/f6f92b51607444d6978aa7dc866417de192ed6af))
+* **deps:** update dependency @vitejs/plugin-react to v6.2.1 ([#91](https://github.com/hoobio/portfolio/issues/91)) ([dc02bf1](https://github.com/hoobio/portfolio/commit/dc02bf1e26f99af3800d2804b3793353f5777788))
+* **deps:** update dependency axios to v1.20.0 [security] ([#73](https://github.com/hoobio/portfolio/issues/73)) ([8d2aa40](https://github.com/hoobio/portfolio/commit/8d2aa406beb295e33d6461ab6c72c07f62c00458))
+* **deps:** update dependency axios to v1.21.0 ([#80](https://github.com/hoobio/portfolio/issues/80)) ([54e9c5a](https://github.com/hoobio/portfolio/commit/54e9c5af162e642fe57643e7e6e878a5f4c3d754))
+* **deps:** update dependency oxlint to v1.90.0 ([#79](https://github.com/hoobio/portfolio/issues/79)) ([f9f1440](https://github.com/hoobio/portfolio/commit/f9f1440f713254026b858d0bd1bae35d54d0738a))
+* **deps:** update dependency typescript to v7.1.2 ([#104](https://github.com/hoobio/portfolio/issues/104)) ([383cea0](https://github.com/hoobio/portfolio/commit/383cea06266ad8c94c020bc277d882342650cc23))
+* **deps:** update dependency vite to v8.2.4 [security] ([#74](https://github.com/hoobio/portfolio/issues/74)) ([f331687](https://github.com/hoobio/portfolio/commit/f3316870a2834a4358a77982f57a2873e7c4004b))
+* **deps:** update dependency vite to v8.3.7 [security] ([#98](https://github.com/hoobio/portfolio/issues/98)) ([371f320](https://github.com/hoobio/portfolio/commit/371f32001442b8363d4d962296547f7545032baa))
+* **deps:** update dependency vitest to v4.1.11 [security] ([#72](https://github.com/hoobio/portfolio/issues/72)) ([52b1fd0](https://github.com/hoobio/portfolio/commit/52b1fd0e21e75066ff67d65ec081accbc7c04af0))
+* **deps:** update pnpm to v11.22.0 ([#70](https://github.com/hoobio/portfolio/issues/70)) ([3771d00](https://github.com/hoobio/portfolio/commit/3771d0079f00001a2363a70f31c23b54cd69cf52))
+* **deps:** update pnpm to v12.16.0 ([#81](https://github.com/hoobio/portfolio/issues/81)) ([a8a6861](https://github.com/hoobio/portfolio/commit/a8a6861c0a4df291cdfb8717f337f9a0f8fda296))
+* **deps:** update pnpm to v12.16.1 ([#82](https://github.com/hoobio/portfolio/issues/82)) ([0c6d56a](https://github.com/hoobio/portfolio/commit/0c6d56adb81131a44c1128dcff0ee636e8347498))
+* **deps:** update pnpm to v12.30.1 ([#103](https://github.com/hoobio/portfolio/issues/103)) ([c6ccac2](https://github.com/hoobio/portfolio/commit/c6ccac2efc29cdb0a1681a5803ab61d8790e8cd0))
+
+
+### Build System
+
+* 📦 disable package install scripts ([#85](https://github.com/hoobio/portfolio/issues/85)) ([93fca44](https://github.com/hoobio/portfolio/commit/93fca44e04faeedefa1715a65f730dd61aaaad60))
+* 📦 override cross-spawn, ws, glob, css-what and csv-parse past open advisories ([#99](https://github.com/hoobio/portfolio/issues/99)) ([466079f](https://github.com/hoobio/portfolio/commit/466079f764aa1c42b3a63fbcc465532e771fb573))
+
 ## [0.1.10](https://github.com/hoobio/portfolio/compare/v0.1.9...v0.1.10) (2026-08-15)
 
 
