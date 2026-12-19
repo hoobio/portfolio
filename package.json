@@ -30,7 +30,7 @@
     "verify": "pnpm install --frozen-lockfile && pnpm run lint && pnpm run typecheck && pnpm run test:coverage && pnpm run build && pnpm run test:e2e && pnpm run test:api"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@usebruno/cli": "4.4.0",
     "oxlint": "1.98.0",
     "prettier": "3.10.3",
