@@ -188,7 +188,8 @@ overrides:
   uuid: 14.0.3
   '@faker-js/faker': 10.6.0
   handlebars: 4.7.10
-  cross-spawn: 7.1.2
+  cross-spawn: 8.0.0
+  execa@5.1.1>cross-spawn: 7.1.2
   ws: 8.23.3
   glob: 15.0.9
   css-what: 8.1.0
