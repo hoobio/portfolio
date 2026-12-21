@@ -20,10 +20,10 @@
     "typecheck": "pnpm -r run typecheck",
     "test": "pnpm -r run test",
     "test:coverage": "pnpm -r run test:coverage",
-    "test:e2e": "start-server-and-test build:preview http://localhost:4173/ 'playwright test --project=local'",
+    "test:e2e": "node tests/with-preview.js playwright test --project=local",
     "test:e2e:against": "playwright test --project=remote",
     "test:api:local:run": "cd tests/api && bru run . --env local",
-    "test:api": "start-server-and-test build:preview http://localhost:4173/ test:api:local:run",
+    "test:api": "node tests/with-preview.js pnpm run test:api:local:run",
     "test:api:against": "cd tests/api && bru run . --env remote",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -34,7 +34,6 @@
     "@usebruno/cli": "4.4.0",
     "oxlint": "1.98.0",
     "prettier": "3.10.3",
-    "start-server-and-test": "3.0.13",
     "typescript": "7.1.2"
   }
 }
