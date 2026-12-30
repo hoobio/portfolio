@@ -190,7 +190,7 @@ overrides:
   handlebars: 4.7.10
   cross-spawn: 7.1.2
   ws: 8.23.4
-  glob: 15.0.18
+  glob: 15.0.19
   css-what: 8.1.0
   csv-parse: 7.0.3
 
@@ -2540,8 +2540,8 @@ packages:
     resolution: {integrity: sha512-ts6Wi+2j3jQjqi70w5AlN8DFnkSwC+MqmxEzdEALB2qXZYV3X/b1CTfgPLGJNMeAWxdPfU8FO1ms3NUfaHCPYg==}
     engines: {node: '>=10'}
 
-  glob@15.0.18:
-    resolution: {integrity: sha512-H51vLx+XGHSwcERb13Q1eH43CDH/I9JvoP1w08Bpzz93O1S/EhtEA/ru7xIxWVT+UBcn8WWLA6KN4VV47eGLxA==}
+  glob@15.0.19:
+    resolution: {integrity: sha512-klfcn3NaIa3/5dgz/1N6tNPZM9MmJEM0i/zTgX1LELogMMDRN8vbWdeuJ8Z6kg2wrQHZ93nTOwvkTqciLPfuPw==}
     engines: {node: 20 || >=22}
 
   google-auth-library@10.5.0:
@@ -6236,7 +6236,7 @@ snapshots:
 
   get-stream@6.0.1: {}
 
-  glob@15.0.18:
+  glob@15.0.19:
     dependencies:
       minimatch: 11.0.30
       path-scurry: 4.1.8
@@ -6944,7 +6944,7 @@ snapshots:
 
   rimraf@5.0.10:
     dependencies:
-      glob: 15.0.18
+      glob: 15.0.19
 
   robust-predicates@3.0.3: {}
 
