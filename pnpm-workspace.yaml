@@ -64,6 +64,9 @@ overrides:
   css-what: 8.1.0
   # GHSA-8cw4-87c7-c6xx: 7.x keeps the CJS parse export @usebruno/cli requires.
   csv-parse: 7.0.3
+patchedDependencies:
+  # @usebruno/requests > shell-env needs execa 5, which calls the private _parse that cross-spawn 8 removed.
+  execa@5.1.1: patches/execa@5.1.1.patch
 minimumReleaseAgeExclude:
   # Renovate security update: vitest@4.1.11
   - vitest@4.1.11

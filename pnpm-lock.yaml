@@ -194,6 +194,9 @@ overrides:
   css-what: 8.1.0
   csv-parse: 7.0.3
 
+patchedDependencies:
+  execa@5.1.1: ccbb36bf284b71af631c27fd92a14df37ad7d5cb91fcb81dcb64f857f5f5b70f
+
 importers:
 
   .:
@@ -6026,7 +6029,7 @@ snapshots:
 
   esutils@2.0.3: {}
 
-  execa@5.1.1:
+  execa@5.1.1(patch_hash=ccbb36bf284b71af631c27fd92a14df37ad7d5cb91fcb81dcb64f857f5f5b70f):
     dependencies:
       cross-spawn: 8.0.0
       get-stream: 6.0.1
@@ -6910,7 +6913,7 @@ snapshots:
   shell-env@4.0.3:
     dependencies:
       default-shell: 2.2.0
-      execa: 5.1.1
+      execa: 5.1.1(patch_hash=ccbb36bf284b71af631c27fd92a14df37ad7d5cb91fcb81dcb64f857f5f5b70f)
       strip-ansi: 7.2.0
 
   side-channel-list@1.0.1:
