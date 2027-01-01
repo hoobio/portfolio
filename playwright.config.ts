@@ -4,7 +4,7 @@ import { defineConfig, devices } from '@playwright/test';
 // - `local`  : runs against `http://localhost:4173` (vite preview, serving
 //              the real production build). The `test:e2e` script in root
 //              package.json builds and spins up preview via
-//              start-server-and-test before invoking.
+//              tests/with-preview.js before invoking.
 // - `remote` : runs against a deployed URL set via PLAYWRIGHT_BASE_URL.
 //              Used for production deployment tests after release.
 //
